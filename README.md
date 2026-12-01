@@ -3,16 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nandita Saha | Student Profile</title>
+  <title>Nandita Saha | Class XI Student Profile</title>
   <style>
     :root {
-      --gradient-bg: linear-gradient(135deg, #ff6b6b 0%, #feca57 35%, #48dbfb 70%, #5f27cd 100%);
-      --card-bg: rgba(255, 255, 255, 0.94);
-      --text-main: #1e272e;
-      --text-muted: #576574;
-      --primary: #5f27cd;
-      --secondary: #ff6b6b;
-      --accent: #00d2d3;
+      --bg-vibrant: linear-gradient(125deg, #ff3cac 0%, #784ba0 35%, #2b86c5 70%, #00f5d4 100%);
+      --card-bg: rgba(255, 255, 255, 0.96);
+      --text-main: #18181b;
+      --text-muted: #52525b;
+      --purple: #7c3aed;
+      --pink: #ec4899;
+      --cyan: #06b6d4;
+      --amber: #f59e0b;
+      --emerald: #10b981;
     }
 
     * {
@@ -24,9 +26,9 @@
 
     body {
       min-height: 100vh;
-      background: var(--gradient-bg);
-      background-size: 300% 300%;
-      animation: gradientShift 12s ease infinite;
+      background: var(--bg-vibrant);
+      background-size: 320% 320%;
+      animation: auroraMove 11s ease infinite;
       color: var(--text-main);
       padding: 2.5rem 1rem;
       display: flex;
@@ -34,7 +36,7 @@
       align-items: flex-start;
     }
 
-    @keyframes gradientShift {
+    @keyframes auroraMove {
       0% { background-position: 0% 50%; }
       50% { background-position: 100% 50%; }
       100% { background-position: 0% 50%; }
@@ -42,37 +44,34 @@
 
     .profile-wrapper {
       width: 100%;
-      max-width: 780px;
+      max-width: 800px;
       background: var(--card-bg);
-      border-radius: 24px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+      border-radius: 26px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28);
       overflow: hidden;
-      backdrop-filter: blur(10px);
     }
 
-    /* Vibrant Top Banner */
     .banner {
-      height: 150px;
-      background: linear-gradient(90deg, #ff9ff3, #feca57, #48dbfb);
-      position: relative;
+      height: 165px;
+      background: linear-gradient(90deg, #ff6b6b, #feca57, #48dbfb, #a55eea);
+      background-size: 200% 200%;
+      animation: auroraMove 9s ease infinite;
     }
 
-    /* Header & Picture */
     .profile-header {
       text-align: center;
       padding: 0 2rem 2rem;
-      margin-top: -75px;
-      position: relative;
+      margin-top: -82px;
     }
 
     .pic-ring {
-      width: 150px;
-      height: 150px;
+      width: 164px;
+      height: 164px;
       border-radius: 50%;
       padding: 6px;
-      background: linear-gradient(45deg, #ff6b6b, #feca57, #1dd1a1, #5f27cd);
+      background: conic-gradient(#ff3cac, #feca57, #10b981, #3b82f6, #ff3cac);
       margin: 0 auto 1rem;
-      box-shadow: 0 10px 25px rgba(95, 39, 205, 0.3);
+      box-shadow: 0 12px 28px rgba(124, 58, 237, 0.32);
     }
 
     .profile-pic {
@@ -80,55 +79,56 @@
       height: 100%;
       border-radius: 50%;
       object-fit: cover;
-      background: #fff;
+      object-position: center;
+      background: #ffffff;
       display: block;
     }
 
     h1 {
-      font-size: 2.1rem;
+      font-size: 2.25rem;
       font-weight: 800;
-      background: linear-gradient(90deg, #5f27cd, #ff6b6b);
+      background: linear-gradient(90deg, #7c3aed, #ec4899, #f59e0b);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      margin-bottom: 0.25rem;
+      margin-bottom: 0.3rem;
     }
 
     .subtitle {
       font-size: 1.05rem;
       font-weight: 600;
       color: var(--text-muted);
-      margin-bottom: 1rem;
+      margin-bottom: 1.1rem;
     }
 
     .badge-row {
       display: flex;
       justify-content: center;
-      gap: 0.6rem;
+      gap: 0.65rem;
       flex-wrap: wrap;
     }
 
     .badge {
-      padding: 0.4rem 1rem;
+      padding: 0.42rem 1.05rem;
       border-radius: 999px;
-      font-size: 0.85rem;
+      font-size: 0.86rem;
       font-weight: 700;
       color: #fff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     }
 
-    .badge-purple { background: #5f27cd; }
-    .badge-coral  { background: #ff6b6b; }
-    .badge-teal   { background: #10ac84; }
+    .badge-class { background: linear-gradient(135deg, #7c3aed, #6366f1); }
+    .badge-roll { background: linear-gradient(135deg, #ec4899, #f43f5e); }
+    .badge-section { background: linear-gradient(135deg, #06b6d4, #10b981); }
 
-    /* Content Body */
     .content {
       padding: 0 2rem 2.5rem;
     }
 
     .section-title {
       font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--primary);
-      margin: 1.75rem 0 1rem;
+      font-weight: 800;
+      color: var(--purple);
+      margin: 1.8rem 0 1rem;
       display: flex;
       align-items: center;
       gap: 0.5rem;
@@ -138,42 +138,42 @@
       content: "";
       flex: 1;
       height: 2px;
-      background: linear-gradient(90deg, #5f27cd44, transparent);
+      background: linear-gradient(90deg, rgba(124, 58, 237, 0.35), transparent);
     }
 
-    /* Info Cards Grid */
     .info-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 1rem;
     }
 
     .info-box {
-      background: #fff;
-      border-radius: 14px;
-      padding: 1rem 1.25rem;
-      border-left: 5px solid var(--primary);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-      transition: transform 0.2s ease;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 1.05rem 1.25rem;
+      border-left: 5px solid var(--purple);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .info-box:nth-child(2) { border-left-color: #ff6b6b; }
-    .info-box:nth-child(3) { border-left-color: #ff9f43; }
-    .info-box:nth-child(4) { border-left-color: #10ac84; }
-    .info-box:nth-child(5) { border-left-color: #2e86de; }
-    .info-box:nth-child(6) { border-left-color: #f368e0; }
+    .info-box:nth-child(2) { border-left-color: var(--pink); }
+    .info-box:nth-child(3) { border-left-color: var(--amber); }
+    .info-box:nth-child(4) { border-left-color: var(--emerald); }
+    .info-box:nth-child(5) { border-left-color: var(--cyan); }
+    .info-box:nth-child(6) { border-left-color: #8b5cf6; }
 
     .info-box:hover {
       transform: translateY(-3px);
+      box-shadow: 0 10px 22px rgba(15, 23, 42, 0.1);
     }
 
     .info-label {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.06em;
       color: var(--text-muted);
       font-weight: 700;
-      margin-bottom: 0.2rem;
+      margin-bottom: 0.25rem;
     }
 
     .info-value {
@@ -182,128 +182,122 @@
       color: var(--text-main);
     }
 
-    /* About Box */
     .about-card {
-      background: linear-gradient(135deg, #f8f9fa, #eef2ff);
-      border-radius: 14px;
+      background: linear-gradient(135deg, #fdf2f8, #eef2ff, #ecfeff);
+      border-radius: 16px;
       padding: 1.25rem 1.5rem;
       color: var(--text-main);
-      line-height: 1.65;
+      line-height: 1.7;
       border: 1px solid #e0e7ff;
     }
 
-    /* Hobbies & Skills Pills */
     .pill-group {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.6rem;
+      gap: 0.65rem;
     }
 
     .pill {
-      padding: 0.45rem 1rem;
-      border-radius: 12px;
-      font-weight: 600;
-      font-size: 0.9rem;
-      background: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      background: #ffffff;
       border: 2px solid #e2e8f0;
       color: var(--text-main);
-      transition: 0.2s ease;
+      transition: all 0.2s ease;
     }
 
     .pill:hover {
-      border-color: var(--secondary);
-      color: var(--secondary);
-      transform: scale(1.04);
+      border-color: var(--pink);
+      color: var(--pink);
+      transform: translateY(-2px);
     }
 
-    /* Footer */
     .footer {
       text-align: center;
       padding: 1.25rem;
-      background: #f1f2f6;
+      background: #f8fafc;
       color: var(--text-muted);
       font-size: 0.85rem;
-      font-weight: 500;
+      font-weight: 600;
+      border-top: 1px solid #e2e8f0;
     }
   </style>
 </head>
 <body>
-
   <div class="profile-wrapper">
-    <!-- Top Colorful Banner -->
     <div class="banner"></div>
 
-    <!-- Profile Picture & Name -->
     <div class="profile-header">
       <div class="pic-ring">
-        <!-- Replace the src link below with your own photo file (e.g., "photo.jpg") -->
         <img
-          src="https://api.dicebear.com/9.x/avataaars/svg?seed=Nandita&backgroundColor=b6e3f4"
+          src="profile.jpg"
+          onerror="this.onerror=null; this.src='https://api.dicebear.com/9.x/avataaars/svg?seed=Nandita&backgroundColor=b6e3f4';"
           alt="Nandita Saha Profile Picture"
           class="profile-pic"
         />
       </div>
       <h1>Nandita Saha</h1>
-      <p class="subtitle">Student &bull; Creative Thinker &bull; Tech Enthusiast</p>
+      <p class="subtitle">Class XI Science Student &bull; Section Tagar</p>
       <div class="badge-row">
-        <span class="badge badge-purple">Class: 10 (Science)</span>
-        <span class="badge badge-coral">Roll No: 01</span>
-        <span class="badge badge-teal">Session: 2026</span>
+        <span class="badge badge-class">Class XI</span>
+        <span class="badge badge-roll">Roll: 309</span>
+        <span class="badge badge-section">Section: Tagar</span>
       </div>
     </div>
 
     <div class="content">
-      <!-- Academic & Personal Details -->
-      <h2 class="section-title">Student Information</h2>
+      <h2 class="section-title">Student Details</h2>
       <div class="info-grid">
         <div class="info-box">
-          <div class="info-label">Full Name</div>
+          <div class="info-label">Name</div>
           <div class="info-value">Nandita Saha</div>
         </div>
         <div class="info-box">
-          <div class="info-label">Class &amp; Group</div>
-          <div class="info-value">Class 10 &mdash; Science</div>
+          <div class="info-label">Class</div>
+          <div class="info-value">Class XI</div>
         </div>
         <div class="info-box">
-          <div class="info-label">Class Roll</div>
-          <div class="info-value">01</div>
+          <div class="info-label">Roll</div>
+          <div class="info-value">309</div>
         </div>
         <div class="info-box">
           <div class="info-label">Section</div>
-          <div class="info-value">Section A</div>
+          <div class="info-value">Tagar</div>
         </div>
         <div class="info-box">
-          <div class="info-label">Institution</div>
-          <div class="info-value">Your School / College Name</div>
+          <div class="info-label">Subject</div>
+          <div class="info-value">Science</div>
         </div>
         <div class="info-box">
-          <div class="info-label">Location</div>
-          <div class="info-value">Rajshahi, Bangladesh</div>
+          <div class="info-label">College</div>
+          <div class="info-value">Rajshahi Cantonment Public School and College</div>
         </div>
       </div>
 
-      <!-- About Me -->
-      <h2 class="section-title">About Me</h2>
+      <h2 class="section-title">About &amp; Interests</h2>
       <div class="about-card">
-        Hello! I am <strong>Nandita Saha</strong>. I love learning new technologies, designing creative web pages, and participating in science fairs and cultural activities. Always curious and excited to build new projects!
+        Hi! I am <strong>Nandita Saha</strong>, a <strong>Science</strong> student of <strong>Class XI</strong> (Roll <strong>309</strong>, Section <strong>Tagar</strong>) at <strong>Rajshahi Cantonment Public School and College</strong>. I enjoy exploring science, creating colorful web pages, and taking on new creative challenges.
       </div>
 
-      <!-- Skills & Interests -->
-      <h2 class="section-title">Skills &amp; Hobbies</h2>
+      <h2 class="section-title">Subjects &amp; Highlights</h2>
       <div class="pill-group">
-        <span class="pill">HTML &amp; CSS</span>
-        <span class="pill">Mathematics</span>
-        <span class="pill">Drawing &amp; Art</span>
-        <span class="pill">Debate &amp; Public Speaking</span>
-        <span class="pill">Reading Books</span>
-        <span class="pill">Photography</span>
+        <span class="pill">Science Group</span>
+        <span class="pill">Physics &amp; Math</span>
+        <span class="pill">Chemistry &amp; Biology</span>
+        <span class="pill">Web Design</span>
+        <span class="pill">Creative Projects</span>
+        <span class="pill">Campus Activities</span>
       </div>
     </div>
 
     <div class="footer">
-      &copy; 2026 Nandita Saha &bull; Personal Profile Page
+      &copy; 2026 Nandita Saha &bull; Rajshahi Cantonment Public School and College
     </div>
   </div>
+</body>
+</html>
 
 </body>
 </html>
